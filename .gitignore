@@ -1,0 +1,13 @@
+# -------------------------------------------------
+# Git ignore for ReadingHabits2
+# -------------------------------------------------
+# Virtual‑environment directories
+venv/
+.venv/
+# Python cache files
+__pycache__/
+*.py[cod]
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+# macOS / Linux system files
+.DS_Store
